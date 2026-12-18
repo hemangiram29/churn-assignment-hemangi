@@ -1,0 +1,106 @@
+{
+  "train_size": 5634,
+  "test_size": 1409,
+  "scale_pos_weight": 2.7686,
+  "best_model": "Random Forest (balanced)",
+  "models": {
+    "Logistic Regression (balanced)": {
+      "precision": 0.5043,
+      "recall": 0.7834,
+      "f1": 0.6136,
+      "roc_auc": 0.8413,
+      "accuracy": 0.7381,
+      "confusion_matrix": {
+        "tn": 747,
+        "fp": 288,
+        "fn": 81,
+        "tp": 293
+      }
+    },
+    "Random Forest (balanced)": {
+      "precision": 0.5278,
+      "recall": 0.7861,
+      "f1": 0.6316,
+      "roc_auc": 0.844,
+      "accuracy": 0.7566,
+      "confusion_matrix": {
+        "tn": 772,
+        "fp": 263,
+        "fn": 80,
+        "tp": 294
+      }
+    },
+    "LightGBM (weighted)": {
+      "precision": 0.5157,
+      "recall": 0.7888,
+      "f1": 0.6237,
+      "roc_auc": 0.8407,
+      "accuracy": 0.7473,
+      "confusion_matrix": {
+        "tn": 758,
+        "fp": 277,
+        "fn": 79,
+        "tp": 295
+      }
+    }
+  },
+  "top_5_features": [
+    {
+      "feature": "Contract_Month-to-month",
+      "score": 0.1553,
+      "metric": "importance"
+    },
+    {
+      "feature": "tenure",
+      "score": 0.1185,
+      "metric": "importance"
+    },
+    {
+      "feature": "TotalCharges",
+      "score": 0.0877,
+      "metric": "importance"
+    },
+    {
+      "feature": "Contract_Two year",
+      "score": 0.0751,
+      "metric": "importance"
+    },
+    {
+      "feature": "OnlineSecurity_No",
+      "score": 0.0748,
+      "metric": "importance"
+    }
+  ],
+  "baseline_top_5_features": [
+    {
+      "feature": "tenure",
+      "score": 1.1236,
+      "metric": "abs_coefficient",
+      "direction": "decreases_churn"
+    },
+    {
+      "feature": "Contract_Two year",
+      "score": 0.7813,
+      "metric": "abs_coefficient",
+      "direction": "decreases_churn"
+    },
+    {
+      "feature": "InternetService_Fiber optic",
+      "score": 0.7053,
+      "metric": "abs_coefficient",
+      "direction": "increases_churn"
+    },
+    {
+      "feature": "MonthlyCharges",
+      "score": 0.6636,
+      "metric": "abs_coefficient",
+      "direction": "decreases_churn"
+    },
+    {
+      "feature": "Contract_Month-to-month",
+      "score": 0.6634,
+      "metric": "abs_coefficient",
+      "direction": "increases_churn"
+    }
+  ]
+}
