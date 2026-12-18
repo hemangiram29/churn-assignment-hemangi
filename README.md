@@ -1,7 +1,5 @@
 # Telco Customer Churn Prediction
 
-**Author:** Hemangi  
-**Start Time:** 2026-12-18 14:06 IST  
 **Python Version:** 3.10+ (tested on Python 3.12.3)
 
 ---
